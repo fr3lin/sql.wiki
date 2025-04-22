@@ -92,8 +92,3 @@
         *   [[LEAD and LAG|LEAD-LAG-Functions]]
     *   [[CTEs (Common Table Expressions)|CTEs]]
     *   [[Dynamic SQL|Dynamic-SQL]]
-
-*   **Other Relevant Roadmaps**
-    *   [PostgreSQL Roadmap](https://roadmap.sh/postgresql) <!-- External Link -->
-    *   [Backend Developer Roadmap](https://roadmap.sh/backend) <!-- External Link -->
-    *   [Detailed SQL Roadmap on roadmap.sh](https://roadmap.sh/sql) <!-- External Link -->
