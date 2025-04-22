@@ -1,60 +1,99 @@
-*   **Welcome & Introduction**
-    *   [[What is SQL?|Home]]
-    *   [[Why Learn SQL?|Why-Learn-SQL]]
-    *   [[Core Concepts: Database, Table, Column, Row, Query|Core-Concepts]]
-    *   [[Relational Database Basics]]
+*   **Introduction**
+    *   [[What is SQL?|Home]] <!-- Assuming Home.md is your landing page -->
+    *   [[Relational Databases|Relational-Databases]]
+    *   [[RDBMS Benefits & Limitations|RDBMS-Benefits-Limitations]]
+    *   [[SQL vs NoSQL Databases|SQL-vs-NoSQL]]
 
-*   **Setup & Tools**
-    *   [[Choosing a Database System (SQLite, MySQL, PostgreSQL)|Choosing a DB System]]
-    *   [[Popular SQL Clients & Editors (DBeaver, Beekeeper, Online)|SQL Clients & Editors]]
-    *   [[Setting Up a Practice Environment]]
-    *   [[Using the Sample Database]]
+*   **Basic SQL Syntax**
+    *   [[SQL Keywords|SQL-Keywords]]
+    *   [[Data Types|Data-Types]]
+    *   [[Operators|Operators]]
+    *   [[Basic Statements Overview|Basic-Statements]] <!-- Overview page linking SELECT, INSERT etc. -->
 
-*   **Querying Data (`SELECT`)**
-    *   [[SELECT and FROM: Retrieving Columns]]
-    *   [[WHERE: Filtering Rows]]
-    *   [[Comparison Operators (=, >, <, !=)|Comparison Operators]]
-    *   [[Logical Operators (AND, OR, NOT)|Logical Operators]]
-    *   [[Filtering Patterns with LIKE|Filtering with LIKE]]
-    *   [[Filtering within Lists (IN)|Filtering with IN]]
-    *   [[Filtering Ranges (BETWEEN)|Filtering with BETWEEN]]
-    *   [[Handling NULL Values (IS NULL)|Handling NULLs]]
-    *   [[ORDER BY: Sorting Results]]
-    *   [[LIMIT / TOP: Limiting Results]]
-    *   [[DISTINCT: Unique Values]]
-    *   [[AS: Aliases for Columns and Tables|Aliases (AS)]]
+*   **Data Definition Language (DDL)**
+    *   [[CREATE TABLE|CREATE-TABLE]]
+    *   [[ALTER TABLE|ALTER-TABLE]]
+    *   [[DROP TABLE|DROP-TABLE]] <!-- Usually paired with CREATE/ALTER -->
+    *   [[TRUNCATE TABLE|TRUNCATE-TABLE]]
 
-*   **Aggregating Data**
-    *   [[Aggregate Functions (COUNT, SUM, AVG, MAX, MIN)|Aggregate Functions]]
-    *   [[GROUP BY: Grouping Rows]]
-    *   [[HAVING: Filtering Groups]]
+*   **Data Manipulation Language (DML)**
+    *   [[SELECT Statement|SELECT-Statement]] <!-- Can cover FROM, WHERE, ORDER BY etc. -->
+    *   [[INSERT Statement|INSERT-Statement]]
+    *   [[UPDATE Statement|UPDATE-Statement]]
+    *   [[DELETE Statement|DELETE-Statement]]
 
-*   **Joining Tables**
-    *   [[Understanding Joins (Why We Need Them)]]
-    *   [[INNER JOIN]]
-    *   [[LEFT JOIN (Outer Join)]]
-    *   [[Joining Multiple Tables]]
-    *   (Optional Later: [[RIGHT JOIN]], [[FULL OUTER JOIN]])
+*   **Aggregate Queries**
+    *   [[Aggregate Functions (SUM, COUNT, AVG, MIN, MAX)|Aggregate-Functions]]
+    *   [[GROUP BY Clause|GROUP-BY]]
+    *   [[HAVING Clause|HAVING]]
 
-*   **Modifying Data (DML)**
-    *   [[INSERT INTO: Adding Rows]]
-    *   [[UPDATE: Modifying Rows]] (`⚠️ Careful with WHERE!`)
-    *   [[DELETE: Removing Rows]] (`⚠️ Careful with WHERE!`)
+*   **Data Constraints**
+    *   [[Primary Key|Primary-Key]]
+    *   [[Foreign Key|Foreign-Key]]
+    *   [[UNIQUE Constraint|UNIQUE-Constraint]]
+    *   [[NOT NULL Constraint|NOT-NULL-Constraint]]
+    *   [[CHECK Constraint|CHECK-Constraint]]
 
-*   **Defining Data (DDL Basics)**
-    *   [[CREATE TABLE: Building Tables]]
-    *   [[Common Data Types (INT, VARCHAR, DATE, etc.)|Common Data Types]]
-    *   [[Constraints (PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL)|Constraints]]
-    *   [[ALTER TABLE: Modifying Tables (Basic)]]
-    *   [[DROP TABLE: Removing Tables]]
+*   **JOIN Queries**
+    *   [[INNER JOIN|INNER-JOIN]]
+    *   [[LEFT JOIN|LEFT-JOIN]]
+    *   [[RIGHT JOIN|RIGHT-JOIN]]
+    *   [[FULL OUTER JOIN|FULL-OUTER-JOIN]]
+    *   [[Self Join|Self-Join]]
+    *   [[Cross Join|Cross-Join]]
 
-*   **Next Steps & Further Learning**
-    *   [[Introduction to Subqueries]]
-    *   [[Introduction to Indexes]]
-    *   [[Introduction to Views]]
+*   **Views**
+    *   [[Creating Views|Creating-Views]]
+    *   [[Modifying Views|Modifying-Views]]
+    *   [[Dropping Views|Dropping-Views]]
 
-*   **Resources & Practice**
-    *   [[Sample Database Schema]]
-    *   [[Practice Exercises]]
-    *   [[Useful Links & Tools]]
-    *   [[Glossary of SQL Terms]]
+*   **Sub Queries**
+    *   [[Types of Sub Queries (Scalar, Column, Row, Table)|Subquery-Types]]
+    *   [[Nested Subqueries|Nested-Subqueries]]
+    *   [[Correlated Subqueries|Correlated-Subqueries]]
+
+*   **Advanced SQL Functions**
+    *   [[String Functions (CONCAT, LENGTH, SUBSTRING, etc.)|String-Functions]]
+    *   [[Numeric Functions (FLOOR, ROUND, ABS, MOD, etc.)|Numeric-Functions]]
+    *   [[Date and Time Functions (DATE, TIME, DATEPART, etc.)|Date-Time-Functions]]
+    *   [[Conditional Functions (CASE, NULLIF, COALESCE)|Conditional-Functions]]
+
+*   **Indexes**
+    *   [[Managing Indexes|Managing-Indexes]]
+    *   [[Indexes and Query Optimization|Index-Query-Optimization]]
+
+*   **Transactions**
+    *   [[Transaction Commands (BEGIN, COMMIT, ROLLBACK, SAVEPOINT)|Transaction-Commands]]
+    *   [[ACID Properties|ACID-Properties]]
+    *   [[Transaction Isolation Levels|Transaction-Isolation-Levels]]
+
+*   **Data Integrity and Security**
+    *   [[Data Integrity Constraints Review|Data-Integrity-Constraints]]
+    *   [[GRANT and REVOKE|GRANT-REVOKE]]
+    *   [[Database Security Best Practices|Database-Security]]
+
+*   **Stored Procedures and Functions**
+    *   [[Stored Procedures|Stored-Procedures]]
+    *   [[User-Defined Functions|User-Defined-Functions]] <!-- Assuming this is the intent -->
+
+*   **Performance Optimization**
+    *   [[Query Optimization Techniques|Query-Optimization-Techniques]]
+        *   [[Using Indexes for Optimization|Using-Indexes-Optimization]]
+        *   [[Optimizing Joins|Optimizing-Joins]]
+        *   [[Reducing Subqueries|Reducing-Subqueries]]
+        *   [[Selective Projection|Selective-Projection]]
+    *   [[Query Analysis Techniques|Query-Analysis-Techniques]]
+
+*   **Advanced SQL Concepts**
+    *   [[Recursive Queries|Recursive-Queries]]
+    *   [[Pivot and Unpivot Operations|Pivot-Unpivot]]
+    *   [[Window Functions|Window-Functions]]
+        *   [[ROW_NUMBER, RANK, DENSE_RANK|Ranking-Window-Functions]]
+        *   [[LEAD and LAG|LEAD-LAG-Functions]]
+    *   [[CTEs (Common Table Expressions)|CTEs]]
+    *   [[Dynamic SQL|Dynamic-SQL]]
+
+*   **Other Relevant Roadmaps**
+    *   [PostgreSQL Roadmap](https://roadmap.sh/postgresql) <!-- External Link -->
+    *   [Backend Developer Roadmap](https://roadmap.sh/backend) <!-- External Link -->
+    *   [Detailed SQL Roadmap on roadmap.sh](https://roadmap.sh/sql) <!-- External Link -->
