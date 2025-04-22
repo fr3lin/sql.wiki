@@ -1,6 +1,6 @@
 *   **Welcome & Introduction**
     *   [[What is SQL?|Home]]
-    *   [[Why Learn SQL?]]
+    *   [[Why Learn SQL?]|Why%E2%80%90Learn%E2%80%90SQL.md]
     *   [[Core Concepts: Database, Table, Column, Row, Query|Core Concepts]]
     *   [[Relational Database Basics]]
 
